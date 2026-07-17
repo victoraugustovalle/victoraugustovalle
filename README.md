@@ -12,7 +12,7 @@
  <a href="https://gitlab.com/victoraugusto3215"><img src="https://img.shields.io/badge/GitLab-FC6D26.svg?style=for-the-badge&logo=GitLab&logoColor=white"></a>
  <a href="https://api.whatsapp.com/send/?phone=%2B5531989656108&text=Ol%C3%A1%2C+Victor.+Tudo+bem%3F+Te+encontrei+pelo+seu+GITHUB.&type=phone_number&app_absent=0"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"></a>
  <H1 align="left">Sobre mim</H1>
-<p align="left">Sou desenvolvedor Full Stack apaixonado por Tecnologia e Inovação, estou sempre em busca de aprender mais. Atualmente estou cursando o  6º periodo do curso de Sistemas de Informação na Faculdade COTEMIG, buscando me aprimorar em desenvolvimento de sofware. Além de programar, gosto de assistir séries, lê um bom livro, ouvir música e explorar novos lugares.</p>
+<p align="left">Sou desenvolvedor Full Stack apaixonado por Tecnologia e Inovação, estou sempre em busca de aprender mais. Atualmente estou cursando o  8º periodo do curso de Sistemas de Informação na Faculdade COTEMIG, buscando me aprimorar em desenvolvimento de sofware. Além de programar, gosto de assistir séries, lê um bom livro, ouvir música e explorar novos lugares.</p>
 
 ## <div align="left"><img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width ="25" align="left"><b align="left"> Skills</b></div>
 <br>
