@@ -17,7 +17,7 @@
 
 <ul align="left">
   <li>💻 Desenvolvedor Full Stack especializado em .NET, C# e React</li>
-  <li>🎓 Terminando Sistemas de Informação, na COTEMIG</li>
+  <li>🎓 Bacharel em Sistemas de Informação, na COTEMIG</li>
     <li>🏆 2º lugar no HackFest 2024, da Feluma</li>
   <li>🗣️ Quase 2 anos como monitor técnico, gosto tanto de aprender quanto de ensinar</li>
   <li>🌎 Adoro comunidades, participo do Google Developer Groups (GDG) e do AWS User Group de BH</li>
